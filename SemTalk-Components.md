@@ -1,4 +1,5 @@
 SemTalk models are built using the following components:
+
 https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png
 
 * Pull-Down Menu
@@ -10,7 +11,7 @@ https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.
 * Properties
 * Connectors
 
-**Diagrams**: Active modeling page. The types of Diagram available are determined by the open SemTalk version. 
+**Diagrams**: Diagrams are the active modeling pages. Each diagram types is associated with objects and rules appropriate for the active diagram. The types of Diagram available are determined by the currently used SemTalk version. 
 For example, a generic BPML version contains diagram types:
 * Business Process Diagram
 * Object Diagram
