@@ -1,14 +1,14 @@
 SemTalk models are built using the following components:
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Dashboard.png)
+https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png
 
 * Pull-Down Menu
 * Window Panels
 * Zoom Window
 * Drag & Drop Objects Panel
 * Diagrams
-> Objects than contain: 
-> > Properties
-> > Connectors
+* > Objects than contain: 
+* > Properties
+* > Connectors
 
 **Diagrams**: Active modeling page. Diagram types are determined by the open SemTalk version. 
 A generic BPML version contains diagram types:
