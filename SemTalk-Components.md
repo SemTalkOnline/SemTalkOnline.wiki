@@ -1,6 +1,6 @@
 SemTalk models are built using the following components:
 
-https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
 
 * Pull-Down Menu
 * Window Panels
