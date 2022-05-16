@@ -1,15 +1,15 @@
 SemTalk models are built using the following components:
-
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
-
 * Pull-Down Menu
 * Window Panels
 * Zoom Window
 * Drag & Drop Objects Panel
 * Diagrams
-* Objects than contain: 
-* Properties
-* Connectors
+* Objects that contain: 
+   * Properties
+   * Connectors
+
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
+
 
 **Diagrams**: Diagrams are the active modeling pages. Each diagram types is associated with objects and rules appropriate for the active diagram. The types of Diagram available are determined by the currently used SemTalk version. 
 For example, a generic BPML version contains diagram types:
@@ -23,8 +23,6 @@ Business Process Diagrams contain:
 * Methods, 
 * States and 
 * Freely definable explanatory text
-Bi-directional Interfaced to key applications and databases
-
-Ain addition to standard SemTalk versions, it is also possible to purchase customization services to tailor templates to specific methodologies or unique needs.  
+Bi-directional Interfaced to key applications and databasesIn addition to standard SemTalk versions, it is also possible to purchase customization services to tailor templates to specific methodologies or unique needs.  
 
 In addition to model components presented in a graphical format, SemTalk also has navigational components designed to optimize content access making it easy to find and modify content if necessary.  Central object libraries are shared in repositories that are available for other projects or other SemTalk versions types. If central repository changes are made, they will then be propagated to all linked templates. Core object information is generally pre-defined repositories defined by the customized template, linked databases or from standard applications such as Microsoft SharePoint. Object attributes located in the repository are also imported, or they can be independently defined by users. Customized models can also be bi-directionally linked to core applications. Additionally there are numerous interfaces and built-in standard and customizable reports and analyses.
