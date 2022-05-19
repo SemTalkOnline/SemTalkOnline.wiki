@@ -1,4 +1,9 @@
-View Menu: The View menu allows you to customize window panes 
+**View**:  The View menu allows users to: 
+* Customize their GUI, 
+* Access key functions such as Search, 
+* View the underlying Repository
+* Access special tools such as SemTalk Worksheet
+* Refresh Menus
+* Customize layout for export to other applications by inserting page breaks.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/View1.png)
-
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/View2.png)
