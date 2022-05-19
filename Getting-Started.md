@@ -11,6 +11,12 @@ Just drag and drop Objects from your stencil onto the Diagram to represent your 
 Since processes scenarios represent a specific sequence of events, on each object there is an auto-draw feature for you to choose the next object. When you used this feature, the connection will be made automatically.
 
 **Naming Objects**
+The primary difference between the two primary Object naming options (double-click and the Properties dialog) is SemTalk's ability to create structured naming conventions. Almost all processes (work-steps) have names that consist of a verb and a noun. For example, the process step 'Send Invoice' is the verb 'Send' and the noun 'Invoice'. SemTalk allows users to create libraries of these verbs and nouns so that all modeling projects remain consistent; interfaces that define information flows remain consistent; and so that central repositories of terms can be created that allow modelers to import/ export key data terms to and from these libraries.
+
+Right-mouse click on a new Task and select Properties.
+
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Properties.png)
+
 
 
 
