@@ -1,6 +1,6 @@
 **Adding Objects to Diagrams**
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Welcome_to_SemTalk.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
 
 Every model requires a workspace on which to model. In SemTalk, these workspaces are referred to as Diagrams. SemTalk simplifies the modeling process by creating modeling workspaces that have the rules built into the modeling environment. The number and type of diagrams, as well as the modeling rules, correspond to each of the standard SemTalk versions.  Each time you open a SemTalk version, whether it is BPMN, EPCs or any customized version type, you are opening a worksheet that comes with a built-in rule-based engine that will only allows you to model what is allowed in the version you have selected.  
 
