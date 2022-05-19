@@ -10,6 +10,9 @@
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_Open1.png)
 
+**File - Save or Save_As**: 
+
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Save.png)
 
 **File – Auto**: Selecting this setting will automatically save your file every 3 Minutes. In larger models, this could decrease performance and it is recommended that you manually save regularly.
 
