@@ -9,7 +9,7 @@ All standard SemTalk commands can be found in the pull-down menu shown above (to
 
 **Object**: SemTalk commands related to the Object selected on the current Diagram.
 
-**Diagram**: Diagrams are the modeling work pages. The Diagrams available depend ot the SemTalk version being used and the currently selected Diagram Type.
+**Diagram**: Diagrams are the modeling work pages. The Diagrams available depend on the SemTalk version being used and the currently selected Diagram Type.
 
 **Explorer**: Navigation tool to go to all SemTalk Objects, Diagrams, Associations and associated information such as Methods, States, Attributes and Diagram Types.
 
