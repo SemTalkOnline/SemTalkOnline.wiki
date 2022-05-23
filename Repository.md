@@ -1,6 +1,6 @@
-The Repository is the SemTalk database where object names, attributes and relationships are stored. 
+The Repository is the SemTalk database where Object, Method, State, Human Resource and Attribute names are managed. 
 
-When you open the SemTalk Default Repository, SemTalk will open the standard default repository or the last used Repository.
+When you open the SemTalk Default Repository, SemTalk will open the last used Repository.
 
 Use the View pull-down menu to access and modify your Repository. 
 
