@@ -9,10 +9,10 @@
    * Show or hide Toolbar
    * Show or hide paperclips on Tasks to show that there are available Attachments.
 * Theme: Default layouts for text and objects
-* Language:
-* MongoDB API: Integrated SemTalk online with MongoDB databases
-* Microsoft Graph
-* Similarity Server:
+* Language: Selects the GUI and Model Language settings
+* MongoDB API: Integrates SemTalk with MongoDB databases
+* Microsoft Graph: Integrates SemTalk with MS Graph
+* Similarity Server: TBA Semantic Settings
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk_Options_All.png)
 
