@@ -8,7 +8,7 @@ SemTalk is also able to create structured naming conventions using the Vocabular
 
 Right-mouse click on a new Task and select Vocabulary.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Properties.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Properties_Vocabulary.png)
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_5.png)
 
