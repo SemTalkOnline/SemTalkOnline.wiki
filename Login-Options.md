@@ -12,7 +12,7 @@
 * Language: Selects the GUI and Model Language settings
 * MongoDB API: Integrates SemTalk with MongoDB databases
 * Microsoft Graph: Integrates SemTalk with MS Graph
-* Similarity Server: TBA Semantic Settings
+* Similarity Server: TBA Semantic Settings such as Domain-Specific Word Embedding
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk_Options_All.png)
 
