@@ -14,3 +14,8 @@ A Vocabulary Window will open. Available Objects (Nouns) and Methods (Verbs) nam
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_5.png)
 
+Users can also directly create names in the Repository by clicking on an blank space and choosing from the existing Objects or Methods.
+
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Repository_Assign_Method.png)
+
+
