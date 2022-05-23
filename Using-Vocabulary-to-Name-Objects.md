@@ -1,3 +1,5 @@
+
+***
 In addition to the two Object naming options:
 1.  Double-click on the Object and,
 2.  Right mouse click on the Object and select Properties and enter the Object name in the Task dialog, 
@@ -11,4 +13,3 @@ Right-mouse click on a new Task and select Vocabulary.
 A Vocabulary Window will open. If a Repository is associated with the SemTalk version you have installed, or the model you currently have open, a pull-down menu for Objects (Nouns) and Methods (Verbs).
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_4.png)
-
