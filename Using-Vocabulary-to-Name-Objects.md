@@ -10,6 +10,6 @@ Right-mouse click on a new Task and select Vocabulary.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_2.png)
 
-A Vocabulary Window will open. If a Repository is associated with the SemTalk version you have installed, or the model you currently have open, a pull-down menu for Objects (Nouns) and Methods (Verbs).
+A Vocabulary Window will open. If a [Repository](https://github.com/SemTalkOnline/SemTalkOnline/wiki/Repository) is associated with the SemTalk version you have installed, or the model you currently have open, a pull-down menu for Objects (Nouns) and Methods (Verbs).
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_4.png)
