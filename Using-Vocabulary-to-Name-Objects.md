@@ -8,7 +8,7 @@ SemTalk is also able to create structured naming conventions using the Vocabular
 
 Right-mouse click on a new Task and select Vocabulary.
 
-https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_5.png
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_5.png)
 
 A Vocabulary Window will open. Available Objects (Nouns) and Methods (Verbs) names from the associated [Repository](https://github.com/SemTalkOnline/SemTalkOnline/wiki/Repository) will be shown in pull-down menu. As you add Object and Method names, they will be automatically added to the [Repository](https://github.com/SemTalkOnline/SemTalkOnline/wiki/Repository). 
 
