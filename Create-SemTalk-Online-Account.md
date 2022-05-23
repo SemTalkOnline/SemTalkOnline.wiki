@@ -6,6 +6,4 @@ If you have an account, login to your account. Unless instructed to access a spe
 
 **Role**: If you just want to view the content, select Viewer. If you want to model or edit an existing file, select Editor
 
-**Options**:  Options are used to select general settings, GUI and modeling languages and to manage interfaces.
-
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Options.png)
+**[Options](https://github.com/SemTalkOnline/SemTalkOnline/wiki/General_Options)**:  Options are used to select general settings, GUI and modeling languages and to manage interfaces. 
