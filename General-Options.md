@@ -1,4 +1,4 @@
-**Login Options**:  Options are used to select general settings, GUI and modeling languages and to integrate model information with databases, repositories and external applications such as Microsoft Graph. 
+**General SemTalk Options**:  Options are used to select general tool settings, GUI and modeling languages and to integrate model information with databases, repositories and external applications such as Microsoft Graph. 
 
 **SemTalk Option Types**:
 
