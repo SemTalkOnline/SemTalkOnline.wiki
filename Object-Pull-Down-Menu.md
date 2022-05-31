@@ -10,6 +10,8 @@ Abailable Object types are:
 
 **Participants**: Participants are the human and technical actors involved in work flows. They could be entities, such as Departments, Specific actors such as the name of the person doing the action or they can be Systems such as the CRM system or a particular technology such as Microsoft Teams.
 
+**Customize Option** within Object dialog boxes: Users often have unique needs. Customized allows users to add their own properties to Object dialog boxes.
+
 Here is an example of a BPMN Object pull-down menu:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Object_4.png)
