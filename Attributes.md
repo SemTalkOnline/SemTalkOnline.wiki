@@ -2,7 +2,7 @@
 
 In SemTalk, there are two Attribute types - **System Defined Attributes**, which are hard-coded into Objects; and **User-Defined Attributes** which are created by users. Both Attribute Types have variables with associated values. System Defined Attributes are the standard entries shown in Property tabs. Only SemTalk product developers are able to change System Defined Attributes. 
 
-
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Attributes1.png)
 
 In the above example, when describing 'Products', Attribute is 'Delivery Date'. 'Delivery Date' consists of a Date variable extracted from a calendar. Variables can also be a pick list such as 'Currency Type' (e.g. a picklist with US Dollars, Euros, Pounds etc.) or it could have a fixed range such as from 5-100. These general 'Delivery Date' variables are defined as Attributes in the superclass 'Product'. 'Product' subclasess are all available products such as 'Product X'. Users create User-Define Attribute would be assigned to the class 'Product' and 'Product X' would inherit the Attribute 'Delivery Date'. Specific Values are set within the individual Products appear when these object are in a process flow. 'Product X' is set to Delivery Date = June 27th, 2022. 
 
