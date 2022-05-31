@@ -1,6 +1,6 @@
 **Attributes** are a set of properties related to an Object. 
 
-In SemTalk, there are two types of Attribute - **System Defined Attributes**, which are hard-coded into Objects; and **User-Defined Attributes** which are created by users. Both Attribute Types have variables for setting and getting associated values. System Defined Attributes are the standard entries shown in Property tabs. Only SemTalk product developers are able to change System Defined Attributes. 
+In SemTalk, there are two Attribute types - **System Defined Attributes**, which are hard-coded into Objects; and **User-Defined Attributes** which are created by users. Both Attribute Types have variables for setting and getting associated values. System Defined Attributes are the standard entries shown in Property tabs. Only SemTalk product developers are able to change System Defined Attributes. 
 
 
 
