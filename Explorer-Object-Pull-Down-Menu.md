@@ -14,4 +14,5 @@ Available Object types are:
 
 Here is an example of a BPMN Object pull-down menu:
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Object_4.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Explorer_Object.png)
+
