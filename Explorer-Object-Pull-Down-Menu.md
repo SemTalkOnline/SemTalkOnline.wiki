@@ -1,6 +1,6 @@
-The Object pull-down menu gives users the ability to create, edit and manage Objects in their models.
+The **Explorer Object** pull-down menu gives users the ability to create, edit and manage Objects in their models.
 
-Aailable Object types are: 
+Available Object types are: 
 
 **Artifacts**: Either Annotations (e.g. comments and links that are not specific to a particular Object) or Data Objects.
 
