@@ -1,6 +1,6 @@
 **Attributes** are a set of properties related to an Object. 
 
-In SemTalk, there are two Attribute types - **System Defined Attributes**, which represent the standard GUI views for Objects; and **User-Defined Attributes** which are created by users for their customozed solutions. Both Attribute Types have variables with associated values. System Defined Attributes are the standard entries shown in Property tabs. Only SemTalk product developers are able to change System Defined Attributes. The SemTalk GUI can be customized using Attributes and configurable layout features.
+In SemTalk, there are two Attribute types - **System Defined Attributes**, which represent the standard GUI views for Objects; and **User-Defined Attributes** which are created by users for their customozed solutions. Both Attribute Types have variables with associated values. System Defined Attributes are the standard entries shown in the Properties tabs. Only SemTalk product developers are able to change System Defined Attributes. The SemTalk GUI can be customized using Attributes and configurable layout features.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Attributes1.png)
 
