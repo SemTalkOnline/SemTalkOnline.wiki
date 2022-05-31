@@ -4,7 +4,7 @@ In SemTalk, there are two Attribute types - **System Defined Attributes**, which
 
 
 
-In the above example, when describing 'Products', Attribute is 'Cost'. 'Cost' consists of a set of variables such as 'Currency Type' (e.g. a picklist with US Dollars, Euros, Pounds etc.) or it could have a fixed range such as from 5-100. These general 'Cost' variables are defined as Attributes in the superclass 'Product'. 'Product' subclasess are all available products such as 'Product X'. Users create User-Define Attribute would be assigned to the class 'Product' and 'Product X' would inherit the Attribute 'Cost'. Specific Values are set within the individual Products. 'Product X' is set to Cost = 10, Currency set to 'US Dollars' and it is checked to make sure that it is within the 'Price Range. 
+In the above example, when describing 'Products', Attribute is 'Delivery Date'. 'Delivery Date' consists of a Date variable extracted from a calendar. Variables can also be a pick list such as 'Currency Type' (e.g. a picklist with US Dollars, Euros, Pounds etc.) or it could have a fixed range such as from 5-100. These general 'Delivery Date' variables are defined as Attributes in the superclass 'Product'. 'Product' subclasess are all available products such as 'Product X'. Users create User-Define Attribute would be assigned to the class 'Product' and 'Product X' would inherit the Attribute 'Delivery Date'. Specific Values are set within the individual Products appear when these object are in a process flow. 'Product X' is set to Delivery Date = June 27th, 2022. 
 
-Once a User-Defined Attribute has been created, it can be assigned to multiple Objects. 
+Once a User-Defined Attribute has been created, it can be assigned to other Objects by choosing it from a picklist when the Attribute tab is selected. 
 
