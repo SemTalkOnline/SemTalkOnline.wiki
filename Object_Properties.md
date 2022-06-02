@@ -22,7 +22,7 @@ When you name an **Object**, after dragging and dropping it onto a **Diagram**, 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties_Comment5.png)
 
-**General - Refinement**:In Business Process Diagrams Tasks can be broken down into Subtasks using the Refinement command. When you select Refinement, a new Business Process Diagram will be opened that is linked to the higher level Task. The newly created Diagram will automatically be given the name of the Task that is being refined.
+**General - Refinement**: In Business Process Diagrams, Tasks can be broken down into Subtasks using the Refinement command. When you select Refinement in a Task right-click menu, a new Business Process Diagram will be opened that is linked to the higher level Task. The newly created Diagram will automatically be given the name of the Task that is being refined.
 
 General - Hyperlinks: Internal and external Hyperlinks can be attached to Objects.
 
