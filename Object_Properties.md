@@ -16,7 +16,7 @@ The following example is for standard **Properties** for a Task. Regardless of t
 **General - Name**: **Object** names must consist of letters and numbers. Other characters (e.g. slashes, underscores, colons and backslashes) are not allowed. 
 When you name an **Object**, after dragging and dropping it onto a **Diagram**, the name will automatically be added to the **Properties** Name.
 
-**General - Index**: This is the ID number for the Object. SemTalk automatically assigns an Index number but this number can be based on existing organizational indexing numbers.
+**General - Index**: This is the Task Index number for the Object as it related to other Task Objects. SemTalk automatically assigns an Index number but this number can be edited to correspond existing organizational indexing numbers.
 
 **General - Comment**: Comments can be added to Objects. Connect the Comment Object to the Task that contains a Comment to see the Comment on your Diagram.
 
