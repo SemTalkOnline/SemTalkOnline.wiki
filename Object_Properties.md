@@ -11,8 +11,6 @@ The following example is for standard **Properties** for a Task. Regardless of t
 
 **Properties - General** (Default settings for a **BPMN version** **Task** in a **Business Process Diagram**):
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties2.png)
-
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties3.png)
 
 **General - Name**: **Object** names must consist of letters and numbers. Other characters (e.g. slashes, underscores, colons and backslashes) are not allowed. 
@@ -20,12 +18,16 @@ When you name an **Object**, after dragging and dropping it onto a **Diagram**, 
 
 General - Index: This is the ID number for the Object. SemTalk automatically assigns an Index number but this number can be based on existing organizational indexing numbers.
 
-General - Comment
+General - Comment: Comments can be added to Objects. Connect the Comment Object to the Task that contains a Comment to see the Comment on your Diagram.
 
-General - Refinement
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties_Comment2.png)
+
+General - Refinement:
+
+General - Hyperlinks
+
 
 **Simulation**:
-
 
 * BPMN,
 * HumanResource, and
