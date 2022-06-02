@@ -2,7 +2,7 @@ Right-click on an **Object** to select **Properties**.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties1.png)
 
-The default settings for **Properties** tags are based on the:
+Default settings for **Properties** tags are based on:
 * SemTalk version selected, 
 * **Object** type selected, and 
 * Modeling rules set by the modeling project team (tab menues are customizable and tabs can be turned on an off depending on modeling requirements). 
