@@ -13,10 +13,16 @@ The following example is for standard **Properties** for a Task. Regardless of t
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties2.png)
 
-**General - Name**: **Object** names must be alpha-numberical characters. Other characters (e.g. Slashes, underscores, colons and backslashes) are not allowed. 
-When you name an **Object** after dragging and dropping it onto a **Diagram**, it will automatically be added to the 
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties3.png)
 
-General - 
+**General - Name**: **Object** names must consist of letters and numbers. Other characters (e.g. slashes, underscores, colons and backslashes) are not allowed. 
+When you name an **Object**, after dragging and dropping it onto a **Diagram**, the name will automatically be added to the **Properties** Name.
+
+General - Index: This is the ID number for the Object. SemTalk automatically assigns an Index number but this number can be based on existing organizational indexing numbers.
+
+General - Comment
+
+General - Refinement
 
 **Simulation**:
 
