@@ -2,7 +2,12 @@ Right-click on an **Object** to select **Properties**.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties1.png)
 
-The default setting for the **Properties** tags that appear are based on the SemTalk version selected, the **Object** type selected and the modeling rules set by the modeling project team (tab menues are customizable and tabs can be turned on an off depending on modeling requirements). The following example shows the standard BPMN version for the Task **Object's** **Properties**. Regardless of the SemTalk modeling environment being used, or the **Diagram** type selected, general principles for **Properties** remain the same.
+The default settings for **Properties** tags are based on the:
+* SemTalk version selected, 
+* **Object** type selected, and 
+* Modeling rules set by the modeling project team (tab menues are customizable and tabs can be turned on an off depending on modeling requirements). 
+
+The following example shows the standard BPMN version for the Task **Object's** **Properties**. Regardless of the SemTalk modeling environment being used, or the **Diagram** type selected, general principles for **Properties** remain the same.
 
 Here is an example of a normal default setting for **Properties - General** in the BPMN version for a Task:
 
