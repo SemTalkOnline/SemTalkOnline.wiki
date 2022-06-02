@@ -20,6 +20,8 @@ General - Index: This is the ID number for the Object. SemTalk automatically ass
 
 General - Comment: Comments can be added to Objects. Connect the Comment Object to the Task that contains a Comment to see the Comment on your Diagram.
 
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties_Comment3.png)
+
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties_Comment2.png)
 
 General - Refinement:
