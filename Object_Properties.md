@@ -2,7 +2,7 @@ Right-click on an **Object** to select **Properties**.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties1.png)
 
-A set of standard **Properties** will appear based on the SemTalk version selected. The tab menu is customizable and tabs can be turned on an off depending on modeling requirements. The following example shows the BPMN Task **Properties**. Regardless of the SemTalk modeling environment being used, or the **Diagram** type selected, general principles remain the same.
+A set of standard **Properties** will appear based on the SemTalk version selected. The tab menu is customizable and tabs can be turned on an off depending on modeling requirements. The following example shows the BPMN Task **Properties**. Regardless of the SemTalk modeling environment being used, or the **Diagram** type selected, general principles for **Properties** remain the same.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties2.png)
 
