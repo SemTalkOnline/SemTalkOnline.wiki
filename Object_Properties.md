@@ -7,9 +7,9 @@ Default settings for **Properties** tags are based on:
 * **Object** type selected, and 
 * Modeling rules set by the modeling project team (tab menues are customizable and tabs can be turned on an off depending on modeling requirements). 
 
-The following example is for standard BPMN version default settings for a Task **Object's** **Properties**. Regardless of the SemTalk modeling environment being used, or the **Diagram** type selected, general principles for **Properties** remain the same.
+The following example is for standard **Properties** for a Task. Regardless of the SemTalk modeling environment being used, or the **Diagram** type selected, general principles for **Properties** remain the same.
 
-**Properties - General** (**BPMN version** for a **Task** in a **Business Process Diagram**):
+**Properties - General** (Default settings for a **BPMN version** **Task** in a **Business Process Diagram**):
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties2.png)
 
