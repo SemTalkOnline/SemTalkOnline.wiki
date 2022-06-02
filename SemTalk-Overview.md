@@ -14,11 +14,13 @@ SemTalk models are built using the following components:
 
 
 **Diagrams**: Diagrams are the active modeling pages. Each diagram types is associated with objects and rules appropriate for the active diagram. The types of Diagram available are determined by the currently used SemTalk version. 
-For example, a generic BPML version contains diagram types:
+For example, a generic BPML version contains the following **Diagram** types:
 * Business Process Diagram
 * Object Diagram
 * Ontology
 * OrgChart
+
+
 Business Process Diagrams contain:
 * Business Objects with their associated Property information, 
 * Connections between business objects, 
