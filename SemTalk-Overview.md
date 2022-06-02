@@ -25,8 +25,9 @@ Business Process Diagrams contain:
 * Business Objects with their associated Property information, 
 * Connections between business objects, 
 * Methods, 
-* States and 
-* Freely definable explanatory text
+* States,
+* Attributes associated with Objects, 
+* Annotation Objects (freely definable explanatory text and links), and
 * Bi-directional interfaces to key applications and databases
 
 In addition to standard SemTalk versions, it is also possible to purchase customization services to tailor templates to specific methodologies or unique needs.  
