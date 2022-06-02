@@ -16,17 +16,15 @@ The following example is for standard **Properties** for a Task. Regardless of t
 **General - Name**: **Object** names must consist of letters and numbers. Other characters (e.g. slashes, underscores, colons and backslashes) are not allowed. 
 When you name an **Object**, after dragging and dropping it onto a **Diagram**, the name will automatically be added to the **Properties** Name.
 
-General - Index: This is the ID number for the Object. SemTalk automatically assigns an Index number but this number can be based on existing organizational indexing numbers.
+**General - Index**: This is the ID number for the Object. SemTalk automatically assigns an Index number but this number can be based on existing organizational indexing numbers.
 
-General - Comment: Comments can be added to Objects. Connect the Comment Object to the Task that contains a Comment to see the Comment on your Diagram.
+**General - Comment**: Comments can be added to Objects. Connect the Comment Object to the Task that contains a Comment to see the Comment on your Diagram.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties_Comment3.png)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties_Comment2.png)
+**General - Refinement**:In Business Process Diagrams Tasks can be broken down into Subtasks using the Refinement command. When you select Refinement, a new Business Process Diagram will be opened that is linked to the higher level Task. The newly created Diagram will automatically be given the name of the Task that is being refined.
 
-General - Refinement:
-
-General - Hyperlinks
+General - Hyperlinks: Internal and external Hyperlinks can be attached to Objects.
 
 
 **Simulation**:
