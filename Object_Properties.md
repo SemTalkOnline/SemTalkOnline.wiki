@@ -9,15 +9,20 @@ Here is an example of a normal default setting for Task **Properties** in the BP
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties2.png)
 
 **Properties** tabs:
-* General,
-* Simulation,
+
+
+
+**General - Name**: **Object** names must be alpha-numberical characters. Other characters (e.g. Slashes, underscores, colons and backslashes) are not allowed. 
+When you name an **Object** after dragging and dropping it onto a **Diagram**, it will automatically be added to the 
+
+General - 
+
+**Simulation**:
+
+
 * BPMN,
 * HumanResource, and
 * Audit
-
-**General - Name**: **Object** names must be alpha-numberical characters. Other characters (e.g. Slashes, underscores, colons and backslashes) are not allowed. 
-When you name an **Object** after dragging and dropping it onto a **Diagram**, it will automatically be added to the **Properties** Name.
-
 
 **Vocabulary** naming option
 SemTalk structured naming convention for naming Tasks is found by useing the right mouse click Vocabulary . Almost all processes (work-steps) have names that consist of a verb and a noun. For example, the process step 'Send Invoice' is the verb 'Send' and the noun 'Invoice'. SemTalk allows users to create libraries of these verbs and nouns so that all modeling projects remain consistent; interfaces that define information flows remain consistent; and so that central repositories of terms can be created that allow modelers to import/ export key data terms to and from these libraries.
