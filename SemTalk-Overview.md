@@ -25,6 +25,8 @@ Business Process Diagrams contain:
 * Methods, 
 * States and 
 * Freely definable explanatory text
-Bi-directional Interfaced to key applications and databasesIn addition to standard SemTalk versions, it is also possible to purchase customization services to tailor templates to specific methodologies or unique needs.  
+* Bi-directional interfaces to key applications and databases
+
+In addition to standard SemTalk versions, it is also possible to purchase customization services to tailor templates to specific methodologies or unique needs.  
 
 In addition to model components presented in a graphical format, SemTalk also has navigational components designed to optimize content access making it easy to find and modify content if necessary.  Central object libraries are shared in repositories that are available for other projects or other SemTalk versions types. If central repository changes are made, they will then be propagated to all linked templates. Core object information is generally pre-defined repositories defined by the customized template, linked databases or from standard applications such as Microsoft SharePoint. Object attributes located in the repository are also imported, or they can be independently defined by users. Customized models can also be bi-directionally linked to core applications. Additionally there are numerous interfaces and built-in standard and customizable reports and analyses.
