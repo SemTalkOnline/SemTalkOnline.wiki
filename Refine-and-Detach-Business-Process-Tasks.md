@@ -2,9 +2,11 @@ Effective graphical process flows are those that are quickly understood. Workflo
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Refinement%20Example.png)
 
-Users open the Refinement via the Diagram Label menu. 
+Users open the Refined Task Diagram via the Diagram Label menu. 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Diagram_Menu_Label.png)
 
-Process Detach
+Detach a Refinement by selecting Detach from the Process pull-down menu.
+
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Process_PullDown_Menu.png)
 
