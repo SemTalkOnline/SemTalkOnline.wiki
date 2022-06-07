@@ -1,4 +1,7 @@
-The **Explorer Object** pull-down menu gives users the ability to create, edit and manage Objects in their models.
+
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Explorer_Object.png)
+
+The **Explorer Objects** pull-down menu gives users the ability to create, edit and manage Objects in their models.
 
 Available Object types are: 
 
