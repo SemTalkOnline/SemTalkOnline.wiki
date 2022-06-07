@@ -1,4 +1,4 @@
 The pull-down Explorer function allows you to navigate to Objects in your model.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Explorer.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Explorer_1.png)
 
