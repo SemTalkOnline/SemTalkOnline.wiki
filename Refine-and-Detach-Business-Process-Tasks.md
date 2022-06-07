@@ -1,8 +1,10 @@
-Refinements of Tasks are new Business Process Diagrams that breakdown the Refined Tasks into their Subtasks. A Refined Task is visible to the model viewer based on the user's default setting of showing the Diagram name as underlined or the Task Object has a plus sign . 
+Effective graphical process flows are those that are quickly understood. Workflows often have so many Tasks that are difficult to clearly understand in a single view. SemTalk simplifies flows by breaking them down into sub-workflows using SemTalk's Refine function. Users create sub-processes by right-mouse clicking on a Task or by selecting the Process - Refine option. Refine opens a new Diagram that is automatically named after the Task that is being Refined. Refined Tasks are visible because the Task is either underlined or the Task Object has a plus sign depending on the user setting selected in SemTalk Option - General menu setting.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Refinement%20Example.png)
 
 Users open the Refinement via the Diagram Label menu. 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Diagram_Menu_Label.png)
+
+Process Detach
 
