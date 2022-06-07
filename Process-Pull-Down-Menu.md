@@ -3,11 +3,16 @@
 
 The Process pull-down menu allows you to manage key process-related model components:
 
-*** Vocabulary**:  
-*** Uncompose**:  
-*** Refine**:
-*** Detach**: 
-*** Swimlane**: 
-*** Renumber**: 
+** Vocabulary**:
+  
+** Uncompose**: 
+ 
+** Refine**:
+
+** Detach**: 
+
+** Swimlane**: 
+
+** Renumber**: 
 
 
