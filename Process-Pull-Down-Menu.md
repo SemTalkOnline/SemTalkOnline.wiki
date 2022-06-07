@@ -11,7 +11,7 @@ Refine:
 
 Detach: 
 
-Swimlane: 
+Swimlane: Swimlane 
 
 Renumber: SemTalk automatically adds an Index number to a Task. Renumber allows users to reset the Indexing number.
 
