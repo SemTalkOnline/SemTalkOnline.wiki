@@ -3,16 +3,16 @@
 
 The Process pull-down menu allows you to manage key process-related model components:
 
-** Vocabulary**:
+Vocabulary:
   
-** Uncompose**: 
+Uncompose: 
  
-** Refine**:
+Refine:
 
-** Detach**: 
+Detach: 
 
-** Swimlane**: 
+Swimlane: 
 
-** Renumber**: 
+Renumber: SemTalk automatically adds an Index number to a Task. Renumber allows users to reset the Indexing number.
 
 
