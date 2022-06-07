@@ -1,5 +1,5 @@
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Explorer_Object.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Exploer_Objects_Menu.png)
 
 The **Explorer Objects** pull-down menu gives users the ability to create, edit and manage Objects in their models.
 
