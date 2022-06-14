@@ -1,4 +1,4 @@
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk_Registration.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SemTalk_Registration2.png)
 
 ****Registration****: First time users must complete the Registration form. 
 
