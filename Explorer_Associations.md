@@ -1,2 +1,0 @@
-Explorer Associations gives users  
-
