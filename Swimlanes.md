@@ -7,4 +7,4 @@
 * **Expand** and **Collapse**: Shows or hides swimlanes to allow users to show the flows between specific swimlane tasks.
 * **Plus/Minus button**: 
 
-Once a **Swimlane** has been created, if you delete the **Swimlane**, it will delete all of the objects in the **Swimlane**. Those objects will continue to remain in the **Repository**.
+Once a **Swimlane** has been created, if you delete the **Swimlane**, it will delete all of the objects in the **Swimlane** in your model. Those objects will continue to remain in the **Repository**.
