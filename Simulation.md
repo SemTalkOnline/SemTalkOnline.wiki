@@ -26,14 +26,6 @@ SequenceFlow Association Simulation Properties
 * ConditionExpression
 * Restart
 
-HumanResource Simulation Properties (Simulation Properties are edited in the OrgChart)
-* Capacity
-* Strategy
-* SetUpTime
-* FixedCost
-* VariableCost
-
-
 Buffer Simulation Properties
 * Capacity
 * FixedCost
@@ -41,8 +33,13 @@ Buffer Simulation Properties
 * FlushTime
 * FlushNumber
 
-Right mouse click and select Properties on an EntryPoint, Task, Resource, Buffer or Association to access the Simulation Properties.
+HumanResource Simulation Properties (Simulation Properties are edited in the OrgChart)
+* Capacity
+* Strategy
+* SetUpTime
+* FixedCost
+* VariableCost
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SimStartEventAll.png)
+Right mouse click and select Properties on an EntryPoint, Task, Buffer or Association in a Business Process Diagram to access the Simulation Properties. Simulation Properties for HumanResources are found when you right mouse click on a HumanResource in an OrgChart.
 
 ![](htps://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Simulation.png)
