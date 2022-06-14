@@ -1,3 +1,0 @@
-**Registration**: First time users must complete the Registration form. If you have an account, login. Unless instructed to access a specific customized **Database**, leave ‘Default’ as your **Database**.  If you have been instructed to access a particular **Database**, select the **Database**from the pull-down menu. 
-
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SemTalk_Registration2.png)
