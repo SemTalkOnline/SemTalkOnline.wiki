@@ -3,6 +3,7 @@
 ****Registration****: First time users must complete the Registration form. 
 
 The Database option selects the LogIn account type for SemTalk Online. 
+
 Databases types are:
 * Default - General accounts via SemTalk Online, 
 * Existing accounts, such as their Microsoft account, or they can 
