@@ -6,7 +6,7 @@
 * Selecting New from the Process - Swimlane - New pull-down menu.
 
 **Swimlane**
-* **New**: Creating **Swimlanes** is an iterative process. The representation of **Swimlanes** in SemTalk Online is based on the principles of the BPMN methodology. A Business Process Diagram's default setting is to show the highest level **Swimlane** on the Business Process Diagram. When you select **Process - Swimlane - New**, a new **Sub-Swimlane** will be created. 
+* **New**: Creating **Swimlanes** is an iterative process. The representation of **Swimlanes** in SemTalk Online is based on the principles of the BPMN methodology. A Business Process Diagram's default setting is to show the highest level **Swimlane** on the Business Process Diagram. When you select **Process - Swimlane - New**, a new **Sub-Swimlane** will be created. Additional Sub-Swimlanes
 
 * **Vertical**: **Swimlanes** can be shown vertically or horizontally. Once this setting has been selected, it in not possible to revert back to the other setting. 
 * **Expand** and **Collapse**: Shows or hides swimlanes to allow users to show the flows between specific swimlane tasks.
