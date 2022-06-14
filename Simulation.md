@@ -42,4 +42,4 @@ HumanResource Simulation Properties (Simulation Properties are edited in the Org
 
 Right mouse click and select Properties on an EntryPoint, Task, Buffer or Association in a Business Process Diagram to access the Simulation Properties. Simulation Properties for HumanResources are found when you right mouse click on a HumanResource in an OrgChart.
 
-![](htps://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Simulation.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SimulationHumanResources.png)
