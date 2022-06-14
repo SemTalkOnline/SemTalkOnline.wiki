@@ -1,4 +1,4 @@
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Explorer_Associations.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Explorer_AssociationsAll.png)
 
-Explorer Associations allows users to navigate to where the different Association types are used.
+Explorer Associations allows users to navigate to the different Association types used in your model.
 
