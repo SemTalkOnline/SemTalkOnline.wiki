@@ -1,5 +1,10 @@
 **Swimlane**: **Swimlanes** are used to show how workflows flow through different organizational or technical channels. Each **Swimlane** represents a different person, group, technology or location. Tasks and resources located in those **Swimlanes** represents the organizational or technical channel's work and resources. 
 
+**Swimlanes** can be created by:
+* Dragging and dropping a Swimlane object from your stencil icons, 
+* Right mouse clicking on an existing Swimlane and selecting New or by,
+* Selecting New from the Process - Swimlane - New pull-down menu.
+
 **Swimlane**
 * **New**: Creating **Swimlanes** is an iterative process. The representation of **Swimlanes** in SemTalk Online is based on the principles of the BPMN methodology. A Business Process Diagram's default setting is to show the highest level **Swimlane** on the Business Process Diagram. When you select **Process - Swimlane - New**, a new **Sub-Swimlane** will be created. 
 
