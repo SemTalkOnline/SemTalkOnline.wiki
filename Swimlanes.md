@@ -5,6 +5,6 @@
 
 * **Vertical**: **Swimlanes** can be shown vertically or horizontally. Once this setting has been selected, it in not possible to revert back to the other setting. 
 * **Expand** and **Collapse**: Shows or hides swimlanes to allow users to show the flows between specific swimlane tasks.
-* **Plus/Minus button**: 
+* **Plus/Minus button**: This button is a short-cut to **Expand or Collapse Swimlanes**.
 
 Once a **Swimlane** has been created, if you delete the **Swimlane**, it will delete all of the objects in the **Swimlane** in your model. Those objects will continue to remain in the **Repository**.
