@@ -9,17 +9,11 @@ Object Names are always automatically mapped to the currently selected Language 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/LanguageSwitching.png)
 
+**NOTE**: This mapping does NOT occur if naming was done using Vocabulary naming.
+
 Language settings are found in:
 * SemTalk Settings: Both the GUI Language and the model Language setting. Click oj the gear button to the right of your pull-down menu, to access Language settings
 * Language pull-down menu: This is used to select the model content Language. The languages that are listed are those where basic SemTalk component names are coded into SemTalk. 
-* Object Language Tab menues: This is where the Object names are mapped to their associated languages. In order to see the Language Tab, it must be turned on. See above.
+* Select Object and go to the Object - Change Class - Language pull-down menu. 
 
-
-
-
-
-The Language model content can also be selected using the Language pull-down menu. These Languages are currently available when modeling Objects in SemTalk.
-
-
-
-The Repository connected to your contains available pre-defined Objects. It is important to create language-consistent Repositories.
+If you use the Vocabulary naming functionality, it is necessary to create multiple models, each with its own unique language-specific Repository. A higher level model can be created that contains links to each of the language-specific models.
