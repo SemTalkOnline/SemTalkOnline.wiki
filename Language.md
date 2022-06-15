@@ -1,4 +1,4 @@
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Language.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Language1.png)
 
 There are two primary Language settings types in SemTalk.
 * GUI Language
