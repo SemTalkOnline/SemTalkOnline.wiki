@@ -11,8 +11,13 @@ BPMN Diagram Types:
 * OrgChart
 
 EPC Diagram Types:
-
-CSA Meta-Model Types:
+* Buffer Model
+* eEPC
+* Knowledge Map
+* Object Model
+* OrgChart
+* PhysResource Model
+* Value Chain
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
 
