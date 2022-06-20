@@ -1,0 +1,1 @@
+Themes are used to format SemTalk's GUI.
