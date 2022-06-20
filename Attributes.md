@@ -1,4 +1,4 @@
-**Attributes** are a set of additional system or user-defined properties related to an Object. 
+**Attributes** are a set of system or user-defined properties related to an Object. 
 
 **Object - Properties - Attributes**:  SemTalk allows users to add Attributes Objects. As Attributes are added, they will be stored in your Respository. They can created or managed in the Object - Properties - Attribute tab; using the Worksheet option or when naming Object using the Vocabulary naming function.
 
