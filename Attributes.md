@@ -1,6 +1,6 @@
 **Attributes** are a set of system or user-defined properties related to an Object. 
 
-**Object - Properties - Attributes**:  SemTalk allows users to add Attributes Objects. As Attributes are added, they will be stored in your Respository. They can created or managed in the Object - Properties - Attribute tab; using the Worksheet option or when naming Object using the Vocabulary naming function.
+**Object - Properties - Attributes**:  SemTalk allows users to add Attributes Objects. As Attributes are added, they will be stored in your Respository. They can created or managed in the Object - Properties - Attribute tab; using the Worksheet option; or when naming Object using the Vocabulary naming function.
 
 In SemTalk, there are two Attribute types - **System Defined Attributes**, which represent the standard GUI views for Objects; and **User-Defined Attributes** which are created by users for their currently active model. Both Attribute Types have variables with associated values. System-Defined Attributes are the standard entries shown in the Properties tabs. Only SemTalk product developers are able to change System Defined Attributes. The SemTalk GUI can be customized using Attributes and configurable layout features.
 
