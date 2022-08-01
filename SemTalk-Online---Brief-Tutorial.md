@@ -29,6 +29,8 @@ Function is limited
 * Able to view models and properties of objects
 * Export as Word, HTML, PNG and JPG
 
+**Open New Model**
+
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Open_New.png)
 
 
