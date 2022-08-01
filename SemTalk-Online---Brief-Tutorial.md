@@ -40,3 +40,4 @@ Function is limited
   - Export: Word, HTML, PNG, JPG, Image File (SVG)
   - Print Preview = Print via WebBrowser
 
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Viewer_GUI_2.png)
