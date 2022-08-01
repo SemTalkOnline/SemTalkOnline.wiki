@@ -22,7 +22,9 @@ EPC Diagram Types:
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
 
 Diagram Pull-Down Menu
+
 New: Creates a new Diagram
+
 Properties: Contains all of the Properties associated with a Diagram
 * Name
 * Class
