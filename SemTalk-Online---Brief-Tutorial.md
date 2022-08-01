@@ -1,6 +1,6 @@
 Stand: July 2022
 
-Login/Registration
+**Login/Registration**
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/SemTalk_Registration2.png)
 
