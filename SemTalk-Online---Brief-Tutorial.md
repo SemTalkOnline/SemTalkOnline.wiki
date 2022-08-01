@@ -26,5 +26,9 @@ Function is limited
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Viewer%20GUI.png)
 
+* Able to view models and properties of objects
+* Export as Word, HTML, PNG and JPG
+
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Open_New.png)
 
 
