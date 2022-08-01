@@ -6,10 +6,17 @@ Login/Registration
 
 Database and repository can be custom built for the customer if desired.
 
-Roles:
+**Roles**:
 
 * Viewer = Read-Only mode
 * Editor = Modeler
 * Administrator = Customization of the GUI
 
 Interface can be customized via options in language and layout.
+
+**Registration**
+* UserID = E-Mail
+* Username = Name Shown
+* Passwort = User-Defined Password
+Key is left blank when using the Demo version 
+
