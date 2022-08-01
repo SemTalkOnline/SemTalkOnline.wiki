@@ -2,7 +2,7 @@ Stand: July 2022
 
 Login/Registration
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/SemTalk_Registration_New.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/SemTalk_Registration2.png)
 
 Database and repository can be custom built for the customer if desired.
 
