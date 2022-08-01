@@ -20,3 +20,11 @@ Interface can be customized via options in language and layout.
 * Passwort = User-Defined Password
 Key is left blank when using the Demo version 
 
+**Viewer Role Interface**:
+
+Function is limited
+
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Viewer%20GUI.png)
+
+
+
