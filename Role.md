@@ -2,7 +2,7 @@
 
 ![Role](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Role.png)
 
-Role settings are selected during login to assign a Role of the model user. 
+Role settings are selected during SemTalk Online login to assign a Role to the user. 
 
  **Viewer**: Users are able to view, but not edit or create models. Most users will simply be viewing exiting models and when logging in, they should select the Viewer role. 
 
