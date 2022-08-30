@@ -11,7 +11,7 @@ Databases types are:
 
 A Repository contains the library of existing SemTalk Objects available for you to use in your models. As you model, new objects will be added to your Repository. Unless instructed to access a specific Repository, leave ‘Default’  as your Repository.  If you have been instructed to access a particular Repository, select the Repository from the Repository pull-down menu.
 
-**Role**: Select your modeling role
+**[Role](https://github.com/SemTalkOnline/SemTalkOnline_EN/wiki/Role)**: Select your modeling role
 
 *  **Viewer**: Users are able to view, but not edit or create models. 
 
