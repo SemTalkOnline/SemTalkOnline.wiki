@@ -39,6 +39,10 @@ Search is used to find Objects that contain your search term. Results will be sh
 
 **Arrows**:
 
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Arrows2.png)
+
+Arrows are used to navigate between higher and lower-level Business Process Diagrams. The up arrow goes to the higher level and the down arrow will either take you to the Refinement of the object or if there is not a Refinement, it will create a new Refinement of the Task.
+
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Arrows1.png)
 
 **Refine (Go Down)**:
