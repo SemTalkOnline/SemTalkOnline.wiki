@@ -26,12 +26,6 @@ Search is used to find Objects that contain your search term. Results will be sh
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Explorer1.png)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Explorer2.png)
-
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Explorer3.png)
-
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Explorer4.png)
-
 **Select**:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Select1.png)
