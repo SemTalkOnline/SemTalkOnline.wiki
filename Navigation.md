@@ -11,7 +11,7 @@ Model Navigation Tools Include:
 
 **Breadcrumbs**:
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Breadcrumbs.png)
+Breadcrumbs are one of the main navigation tools for navigating through various Diagrams. They are the overview of where the currently active Diagram is within your model. When you click on any component of the breadcrumb, you will go to that Diagram.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Breadcrumbs2.png)
 
