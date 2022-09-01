@@ -24,7 +24,7 @@ Search is used to find Objects that contain your search term. Results will be sh
 
 **Explorer**:
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Explorer1.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Explorer_Object.png)
 
 **Select**:
 
