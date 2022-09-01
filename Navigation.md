@@ -18,7 +18,7 @@ Breadcrumbs are one of the main navigation tools for navigating through various 
 
 **Search**:
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Search1.png)
+Search is used to find Objects that contain your search term. Results will be shown as a table of all of where this term is used in each Object type.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Search2.png)
 
