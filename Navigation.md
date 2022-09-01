@@ -5,6 +5,9 @@ Model Navigation Tools Include:
 * Select,
 * Arrows, and
 * Refine
+* Navigator Tool
+
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/NavigationOverview.png)
 
 **Breadcrumbs**:
 
