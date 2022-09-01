@@ -3,8 +3,9 @@ Model Navigation Tools Include:
 * Search,
 * Explorer,
 * Select,
-* Arrows, and
-* Refine
+* Arrows,
+* Between Diagrams
+* Refine, and
 * Navigator Tool
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/NavigationOverview.png)
@@ -34,7 +35,7 @@ Search is used to find Objects that contain your search term. Results will be sh
 
 **Between Diagrams**:
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Diagram_Menu_Label.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/NavigationBetweenDiagrams.png)
 
 **Arrows**:
 
