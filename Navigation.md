@@ -47,7 +47,7 @@ Arrows are used to navigate between higher and lower-level Business Process Diag
 
 **Refine (Go Down)**:
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refinement.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refinement%20Example.png)
 
 **Navigator Tool**:
 
