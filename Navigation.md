@@ -34,9 +34,7 @@ The Explorer is able to access and edit all Objects. Find an Object by selecting
 **Select**:
 Select is used to change a particular system or resource to a different system or resource. Select a system or resource and use the Select command to open a resource or system picklist. When you select the desired system or resourse, it will immediately change in your model.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Select1.png)
-
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Select2.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Select3.png)
 
 **Between Diagrams**:
 
