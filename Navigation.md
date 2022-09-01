@@ -24,6 +24,9 @@ Search is used to find Objects that contain your search term. Results will be sh
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Search2.png)
 
 **Explorer**:
+The Explorer is able to access and edit all Objects. Find an Objects by selecting the Object type and selecting your Object from the list. After selection, all attributes of the Object will be shown.
+
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/ExplorerPullDownMenu.png)
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Explorer_Object.png)
 
