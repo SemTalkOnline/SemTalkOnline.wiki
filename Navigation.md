@@ -4,7 +4,7 @@ Model Navigation Tools Include:
 * Explorer,
 * Select,
 * Arrows,
-* Between Diagrams
+* Between Diagrams,
 * Refine, and
 * Navigator Tool
 
