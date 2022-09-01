@@ -12,7 +12,7 @@ Model Navigation Tools Include:
 
 **Breadcrumbs**:
 
-Breadcrumbs are one of the main navigation tools for navigating through various Diagrams. They are the overview of where the currently active Diagram is within your model. When you click on any component of the breadcrumb, you will go to that Diagram.
+Breadcrumbs are one of the main navigation tools for navigating through various Diagrams. They are the overview of where the currently active Diagram is within your model. When you click on a higher level Breadcrumb, you will go to that Diagram. Clicking on the arrow next to highest level Breadcrumb will present a clickable list of all of the Diagrams in your model. 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Breadcrumbs2.png)
 
@@ -48,5 +48,11 @@ Arrows are used to navigate between higher and lower-level Business Process Diag
 **Refine (Go Down)**:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refinement.png)
+
+**Navigator Tool**:
+
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Navigator.png)
+
+When it is difficult to physically walk through a process flow, the Navigator tool reads out-loud the Task Object’s name. The Navigator arrows shown how the process flow should be read. Up and down reads the between Refinements and higher-level processes and left and right reads the process flow forwards or backwards on the current Diagram. 
 
 
