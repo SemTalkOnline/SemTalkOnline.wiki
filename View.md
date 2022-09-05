@@ -8,4 +8,3 @@
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/View6.png)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/View2.png)
