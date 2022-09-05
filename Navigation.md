@@ -4,7 +4,7 @@ Model Navigation Tools Include:
 * Explorer,
 * Select,
 * Arrows,
-* Pull-down lists Between Diagrams or Within Diagrams,
+* Pull-down Lists: Between Diagrams or Objects Within Diagrams,
 * Refine, and
 * Navigator Tool
 
