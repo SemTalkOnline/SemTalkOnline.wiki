@@ -4,7 +4,7 @@ Model Navigation Tools Include:
 * Explorer,
 * Select,
 * Arrows,
-* Between Diagrams,
+* Pull-down lists Between Diagrams or Within Diagrams,
 * Refine, and
 * Navigator Tool
 
@@ -36,7 +36,7 @@ Select is used to change a particular system or resource to a different system o
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Select3.png)
 
-**Between Diagrams**:
+**Between or Within Diagrams**:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/NavigationBetweenDiagrams.png)
 
