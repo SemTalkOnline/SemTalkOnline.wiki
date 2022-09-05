@@ -40,6 +40,8 @@ Select is used to change a particular system or resource to a different system o
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/NavigationBetweenDiagrams.png)
 
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Page2.png)
+
 **Arrows**:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Arrows2.png)
