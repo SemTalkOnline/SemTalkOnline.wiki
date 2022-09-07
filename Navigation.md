@@ -5,7 +5,7 @@ Model Navigation Tools Include:
 * Select,
 * Arrows,
 * Pull-down Lists: Between Diagrams or Objects Within Diagrams,
-* Refine, and
+* Refine & Go Up, and
 * Navigator Tool
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/NavigationOverview.png)
@@ -50,7 +50,9 @@ Arrows are used to navigate between higher and lower-level Business Process Diag
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Arrows1.png)
 
-**Refine (Go Down)**:
+**Refine (Go Down) & Go Up**:
+
+Navigation in Models with refinements uses the Properties - **Refine** and Properties **Go Up** commands.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refinement%20Example.png)
 
