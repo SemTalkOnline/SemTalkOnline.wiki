@@ -52,11 +52,13 @@ Arrows are used to navigate between higher and lower-level Business Process Diag
 
 **Refine (Go Down) & Go Up**:
 
-Navigation in Models with Refinements uses the Properties - **Refine**, and Properties - **Go Up** commands. 
+Navigation in Models with Refinements uses the Properties - **Refine**, and Properties - **Go Up** commands.
 
 If you right-click on a Task Object that does not have a Refinement and click **Refine,** a Refinement Diagram is automatically created and opened. The new Refinement will include a Swimlane that contains an Event Object that triggers the new Refinement process flow. Use the **Go Up** command to return to the higer-level Diagram. 
 
-When you right-mouse click on a Task that has a Refinement, **Refine** will open the Refinement Diagram for that Object. **Refine** is the equivalent of a Go Down command.
+When you right-mouse click on a Task that has a Refinement, **Refine** will open the Refinement Diagram for that Object. **Refine** is the equivalent of a Go Down command. The Arrow keys provide the same function. If you click on the Down Arrow over a Refined Task, it will navigate to the Refinement. In reverse, if you are in the Refinement and click an Up arrow, it will take you to the higher-level Diagram.
+
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Refine7.png)
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refine3.png)
 
