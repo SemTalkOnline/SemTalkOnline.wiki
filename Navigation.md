@@ -54,7 +54,9 @@ Arrows are used to navigate between higher and lower-level Business Process Diag
 
 Navigation in Models with Refinements uses the Properties - **Refine**, and Properties - **Go Up** commands. 
 
-If you right-click on a Task Object that does not have a Refinement and click **Refine,** a Refinement Diagram is automatically created and opened. The new Refinement will include a Swimlane that contains an Event Object that triggers the new Refinement process flow. Use the **Go Up** command to return to the higer-level Diagram. When a Refinement exists, right mouse-click **Refine** will open the Refinement Diagram for that Object.
+If you right-click on a Task Object that does not have a Refinement and click **Refine,** a Refinement Diagram is automatically created and opened. The new Refinement will include a Swimlane that contains an Event Object that triggers the new Refinement process flow. Use the **Go Up** command to return to the higer-level Diagram. 
+
+When you right-mouse click on a Task that has a Refinement, **Refine** will open the Refinement Diagram for that Object. **Refine** is the equivalent of a Go Down command.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refine3.png)
 
@@ -65,5 +67,3 @@ If you right-click on a Task Object that does not have a Refinement and click **
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Navigator.png)
 
 When it is difficult to physically walk through a process flow, the Navigator tool reads out-loud the Task Object’s name. The Navigator arrows shown how the process flow should be read. Up and down reads the between Refinements and higher-level processes and left and right reads the process flow forwards or backwards on the current Diagram. 
-
-
