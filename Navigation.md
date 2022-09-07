@@ -52,7 +52,9 @@ Arrows are used to navigate between higher and lower-level Business Process Diag
 
 **Refine (Go Down) & Go Up**:
 
-Navigation in Models with refinements uses the Properties - **Refine** and Properties **Go Up** commands.
+Navigation in Models with refinements uses the Properties - **Refine** and Properties **Go Up** commands. 
+
+![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refine3.png)
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Refinement%20Example.png)
 
