@@ -8,10 +8,10 @@ Object Names are always automatically mapped to the currently selected Language 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/LanguageSwitching.png)
 
-**NOTE**: This mapping does also occur if naming was done using Vocabulary naming, but noun and verb are translated separately.
+**NOTE**: This mapping also occurs if naming was done using Vocabulary naming, but noun and verb are translated separately.
 
 Language settings are found in:
-* SemTalk Settings: Both the GUI Language and the model Language setting. Click oj the gear button to the right of your pull-down menu, to access Language settings
+* SemTalk Settings: Both the GUI Language and the Model Language setting. Click on the gear button to the right of your pull-down menu, to access Language settings
 * Language pull-down menu: This is used to select the model content Language. The languages that are listed are those where basic SemTalk component names are coded into SemTalk. 
 * Select Object and go to the Object - Change Class - Language pull-down menu. 
 
