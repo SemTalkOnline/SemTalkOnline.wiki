@@ -6,7 +6,7 @@
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_New.png)
 
-**File Open**: Opens a new Model file. Available model types are show related to the SemTalk version chosen.
+**File Open**: Opens a window that contains a selectable list of all available models along with their CheckIn/ CheckOut status.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_Open1.png)
 
