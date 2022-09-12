@@ -2,7 +2,7 @@ Stand: July 2022
 
 **Login/Registration**
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Registration1.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/LoginRegister.png)
 
 Database and repository can be custom built for the customer if desired.
 
@@ -10,6 +10,7 @@ Database and repository can be custom built for the customer if desired.
 
 * Viewer = Read-Only mode
 * Editor = Modeler
+* Meta Model Editor
 * Administrator = Customization of the GUI
 
 Interface can be customized via options in language and layout.
