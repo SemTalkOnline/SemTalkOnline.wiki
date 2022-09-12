@@ -1,3 +1,3 @@
-**File Open**: Opens a directory of available Models. The model types shown are related to the SemTalk version chosen. If you open a model that is chacked out by another user, you will see an RO (Read Only) next to the model name in your explorer. 
+**File Open**: Opens a directory of available Models. The model types shown are related to the SemTalk version chosen. If you open a model that is checked out by another user, you will see a red error message next to the model name in your explorer stating that the model is checked out to <user x>. You can use the Save As command to create a new version or, if you are a model Administrator, you can check the model back in.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_Open1.png)
