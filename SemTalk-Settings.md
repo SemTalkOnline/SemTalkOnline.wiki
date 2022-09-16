@@ -1,8 +1,8 @@
-**General SemTalk Options**:  Options are used to select general tool settings, GUI and modeling languages and to integrate model information with databases, repositories and external applications such as Microsoft Graph. 
-
 Access Settings using the Settings Icon in the toolbar or by selecting **Tools - Settings**.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SettingsIcon2.png)
+
+**General SemTalk Options**:  Options are used to select general tool settings, GUI and modeling languages and to integrate model information with databases, repositories and external applications such as Microsoft Graph. 
 
 **SemTalk Settings**:
 
