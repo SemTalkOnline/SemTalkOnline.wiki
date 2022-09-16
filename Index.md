@@ -8,5 +8,7 @@ Edit Indexing numbering:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexB.png)
 
+View indexing on Tasks by selecting the View - Redraw Rebuild Menues.
+
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexC.png)
 
