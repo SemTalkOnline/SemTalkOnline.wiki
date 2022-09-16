@@ -7,7 +7,7 @@ Activate the Indexing function:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexD.png)
 
-Edit Indexing numbering:
+Edit Index numbers by selecting a Task Object and selecting Properties. Reorder all Index numbers by picking the highest level Task and assign the number '1'. If Tasks shown should conform to a prexisting indexing system, just add the alpha-numberic Index name to each object.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexB.png)
 
