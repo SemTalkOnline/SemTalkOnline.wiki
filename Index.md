@@ -1,6 +1,6 @@
-SemTalk allows Indexing of Tasks. When selected, Index numbers are assigned automatically as each Task is created using standard nomenclature (e.g. 1, 1.1, 1.1.1) 
+SemTalk allows Indexing of Tasks. When selected, Index numbers are assigned automatically to Tasks and Subtasks as they are created. Index numbering uses standard nomenclature (e.g. 1, 1.1, 1.1.1).
 
-Activate the Indexing function: 
+Activate the Indexing: 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexA.png)
 
@@ -8,7 +8,7 @@ Edit Indexing numbering:
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexB.png)
 
-View indexing on Tasks by selecting the View - Redraw Rebuild Menues.
+View indexing on Tasks by selecting the pull-down menu **View - Redraw Rebuild Menues**.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexC.png)
 
