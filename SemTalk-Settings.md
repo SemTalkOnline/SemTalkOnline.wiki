@@ -4,7 +4,7 @@ Access Settings using the Settings Icon in the toolbar or by selecting **Tools -
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SettingsIcon2.png)
 
-**SemTalk Option Types**:
+**SemTalk Settings**:
 
 * General: Allows users to select or deselect key SemTalk functions:
    * BPMN 2.X Symbols
