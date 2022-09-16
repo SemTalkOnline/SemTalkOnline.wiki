@@ -1,4 +1,4 @@
-SemTalk allows Indexing of Tasks. When selected, Index numbers are assigned automatically to Tasks and Subtasks as they are created. Index numbers with are shown in the upper right-hand corner of model Tasks using standard nomenclature (e.g. 1, 1.1, 1.1.1). Indices are standard text fields that can be customized conform to pre-existing or specialized indexing requirements.
+SemTalk allows Indexing of Tasks. When selected, Index numbers are assigned automatically to Tasks and Subtasks as they are created. Index numbers are shown in the upper right-hand corner of model Tasks using standard nomenclature (e.g. 1, 1.1, 1.1.1). Indices are text fields that can be customized to conform to pre-existing or specialized indexing requirements.
 
 Activate the Indexing function:
 
