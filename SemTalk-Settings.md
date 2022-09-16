@@ -16,7 +16,7 @@ Access Settings using the Settings Icon in the toolbar or by selecting **Tools -
 
 Settings - General
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SettingsGeneral1.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SettingsGeneral2.png)
 
    * BPMN 2.X Symbols
    * Show if refinements should be viewed as underlined Task names
