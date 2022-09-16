@@ -11,7 +11,7 @@ Edit Index numbers by selecting a Task Object and selecting Properties. Reorder 
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexB.png)
 
-Index numbers are shown in the upper right-hand corner of Task Objects. If the Index number does not appear, select the pull-down menu **View - Redraw Rebuild Menues**.
+Index numbers are shown in the upper right-hand corner of Task Objects. If the Index number does not appear, please select the pull-down menu **View - Redraw Rebuild Menues**.
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/IndexC.png)
 
