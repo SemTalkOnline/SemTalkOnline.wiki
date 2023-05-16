@@ -2,9 +2,9 @@
 
 Add the Attribute tab to your Object using Customization.
 
-Open the Object's Properties and select Attributes.
+Open the Object's Properties using your right click menu and select Attributes and then select New.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/CutomizeAttributes.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Attributes2.png)
 
 [USER INFO 2022.docx](https://github.com/SemTalkOnline/SemTalkOnline/files/11484529/USER.INFO.2022.docx)
 
