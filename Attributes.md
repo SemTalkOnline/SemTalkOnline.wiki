@@ -4,7 +4,9 @@ Add the Attribute tab to your Object using Customization.
 
 Open the Object's Properties and select Attributes.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Customize.png)
+![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/CutomizeAttributes.png)
+
+[USER INFO 2022.docx](https://github.com/SemTalkOnline/SemTalkOnline/files/11484529/USER.INFO.2022.docx)
 
 **Object - Properties - Attributes**:  SemTalk allows users to add Attributes Objects. As Attributes are added, they will be stored in your Respository. They can created or managed in the Object - Properties - Attribute tab; using the Worksheet option; or when naming Object using the Vocabulary naming function.
 
