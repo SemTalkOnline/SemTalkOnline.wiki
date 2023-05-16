@@ -16,17 +16,32 @@ You can use the Save As command to create a new version or, if you are a model A
 
 ![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SaveAs.png)
 
-**File – Auto**: Selecting this setting will automatically save your file every 3 Minutes. In larger models, this could decrease performance and it is recommended that you manually save regularly.
+**File - Import**: This allows users to import other SemTalk Models, Merge multiple Models together, import OWL models and BPMN models.
 
-**File – Local**:  This setting will Upload / Download your file directly onto your computer.
+
+
+
+
+
+
+
+
+
+**File - Portal**: Allows a Portal approval function and it publishes the Model to a SemTalk Portal.
 
 **File – Import / Export**: SemTalk Online is able to save models into different modeling formats, depending on the SemTalk Online modules you have downloaded.
 
-**File – Check In / Check Out**:  Allows users to control model access to minimize model inconsistencies
+**File – Check In / Check Out**:  Allows users to control model access to minimize model inconsistencies.
 
-**File – Image File**: Exports the active diagram as a SVG file.
+**File - Document Properties**: This adds documentation features such as Date Created, Created By, Date and Time of last Revision and data about who created and edited the SemTalk Model. This meta data can be extended and modified as needed.
+
+**File - Share**: This allows users to send a link so that others can view (but not edit) static views of the model. 
+
+**File – Image File**: Exports the active diagram as a SVG file.This a
 
 **File – Print Preview**: Shows the layout of print pages.
+
+**File - Close**: This closes the active model and immediately opens a new empty model of the same kind.
 
 
 
