@@ -5,4 +5,4 @@
 
 Available files are stored locally, on your **Computer** or available online files are located by selecting **Database**. When selecting Database models, SemTalk automatically updates associated data such as the date last **Modified**, the last author in **ModifiedBy** and the **CheckOut** status.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Open.png)
+![](./images/Open.png)
