@@ -23,4 +23,4 @@ Opens the Diagram that is one step higher.
 This allows users to insert existing System and Objects from either Local or Repository picklists.
 
 **Paste**: 
-Paste Objects that were either copied or cut.
+Pastes Objects that were either copied or cut.
