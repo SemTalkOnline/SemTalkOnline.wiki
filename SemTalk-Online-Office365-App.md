@@ -1,1 +1,0 @@
-SemTalk Online can be integrated in Microsoft Teams as Tab in a Channel or a personal App.
