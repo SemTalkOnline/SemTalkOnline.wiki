@@ -18,7 +18,7 @@ The Open dialog then allows the user to select a file from this folder for editi
 
 But even if MongoDB or Microsoft Graph are enabled, files can still be stored locally. For this, the Save dialog provides a "Download" button, and the Open dialog offers a "Browse" button.
 
-![Dateien Herunterladen oder Durchsuchen](./images/dateidownloaddurchsuchen.png)
+![Browse or download files](./images/filebrowsedownload.png)
 
 
 # Storing files in SharePoint libraries
@@ -35,7 +35,7 @@ If the use of Microsoft Graph is enabled or SemTalk Online is used in a Microsof
 If SemTalk Online is run as a Teams tab or otherwise within the Microsoft 365 environment, users are already logged in, and SemTalk Online uses the user’s account and granted permissions to access files via Microsoft Graph.
 In exceptional cases, it may be necessary to log in again using the M365 Login button from the user menu.
 
-![Log In with Microsoft 365 Account](./images/M365anmelden.png)
+![Log In with Microsoft 365 Account](./images/m365login.png)
 
 When using the SemTalk Online web application, after activating Microsoft Graph, a login with the user’s Microsoft 365 account is mandatory. It is also required again for each session, since the web application runs outside the user’s Microsoft 365 environment.
 
@@ -47,7 +47,7 @@ This scenario is possible when SemTalk Online is used as a tab in Microsoft Team
 
 In the SemTalk options, under the Microsoft 365 tab, this configuration can be viewed. In the example image, the library is named "SDX" and is located on a site called "Modellierung". A folder could also be specified. The user must, of course, have read/write permissions for the SharePoint site in order to open and save files in the given library.
 
-![SemTalk Options for fixed library](./images/festeBibliothek.png)
+![SemTalk options for fixed library](./images/fixedlibrary.png)
 
 A user with administrative rights can change these settings for all other users and set them as default.
 When SemTalk Online is used as a tab in Microsoft Teams, the library name and SharePoint site must be entered directly in the tab configuration when it is created.
@@ -61,11 +61,11 @@ When SemTalk Online is used as a personal app, this mode must be used by default
 
 In the SemTalk options, the use of a fixed SharePoint library can be disabled.
 
-![SemTalk options: fixed library disabled](./images/ohnefestebibliothek.png)
+![SemTalk options: fixed library disabled](./images/withoutfixedlibrary.png)
 
 In the Open as well as in the Save dialog, a SharePoint site must then always be selected. This is done by entering the name or part of the name of a SharePoint site (of which the user is a member) into the search box of the dialog and starting a search. SemTalk Online will show all matching SharePoint sites and allow the user to navigate within them and select a specific library for saving.
 
-![File open without fixed library](./images/ohnefestebibliothekoeffnen.png)
+![File open without fixed library](./images/withoutfixedlibraryopen.png)
 
 
 # Storing files in a MongoDB
