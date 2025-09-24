@@ -1,7 +1,7 @@
 **Welcome to SemTalk Online**
 
 SemTalk Online Help consists of individual wiki pages that describe SemTalk's core features. Simply select the desired topic from menu shown on the right side of each Help page.
-General information about SemTalk and additional products can be found on our [website](https://www.semtation.de/semtalk-online)
+General information about SemTalk, as well as additional product and service information, can be found on our [website](https://www.semtation.de/semtalk-online)
 
 SemTalk models are built using the following components:
 * Pull-Down Menus
