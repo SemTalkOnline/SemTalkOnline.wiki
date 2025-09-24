@@ -1,4 +1,7 @@
-SemTalk® is a tool for business process modeling and ontology editing. SemTalk is designed to manage process knowledge, in terms of both workflows and when identifying and providing metadata for documents and other content-related requirements such as portals and smart forms.
+**Welcome to SemTalk Online**
+
+SemTalk Online Help consists of individual wiki pages that describe SemTalk's core features. Simply select the desired topic from menu shown on the right side of this Help page.
+General information about SemTalk and additional products can be found on our [website](https://www.semtation.de/semtalk-online)
 
 SemTalk models are built using the following components:
 * Pull-Down Menus
