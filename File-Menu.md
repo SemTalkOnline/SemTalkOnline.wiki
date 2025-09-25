@@ -1,6 +1,6 @@
 **File**: Manages the selection of new and available files that can be accessed or exported.
 
-![alt text](images/PullDownMenu2.png)
+![alt text](images/FilePullDownMenu.png)
 
 **File New**:
 
