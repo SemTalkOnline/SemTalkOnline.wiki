@@ -1,5 +1,10 @@
-**Welcome to SemTalk Online**
+**Home Pull-Down Menu**:  The View menu allows users to: 
+* Customize their GUI, 
+* Access key functions such as Search, 
+* View the underlying Repository
+* Access special tools such as SemTalk Worksheet
+* Refresh Menus
+* Customize layout for export to other applications by inserting page breaks.
 
-SemTalk Online Help consists of individual wiki pages that describe SemTalk's core features. Simply select the desired topic from menu shown on the right side of each Help page.
+![alt text](images/HomePullDownMenu.png)
 
-Please visit our [website](https://www.semtation.de/en/) to learn more about SemTalk Online and our product range.
