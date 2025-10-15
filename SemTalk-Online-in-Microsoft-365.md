@@ -1,8 +1,8 @@
-**SemTalk Online App** integrates seamlessly into the Microsoft 365 environment. This allows organizations to use the SemTalk Online App directly within familiar Microsoft environments such as Microsoft Teams, Outlook, and other Office 365 services. By embedding the SemTalk Online App into the existing Microsoft environment, users benefit from a unified workspace where process modeling, collaboration, and knowledge management are fully connected within the tools they use every day.
+**SemTalk Online** integrates seamlessly into the Microsoft 365 environment. This allows organizations to use SemTalk Online directly within familiar Microsoft environments such as Microsoft Teams, Outlook, and other Office 365 services. By embedding SemTalk Online into the existing Microsoft environment, users benefit from a unified workspace where process modeling, collaboration, and knowledge management are fully connected within the tools they use every day.
 
-# SemTalk Online App as a Personal Tab in the Microsoft 365 Environment
+# SemTalk Online as a Personal Tab in the Microsoft 365 Environment
 
-Users can set up the SemTalk Online App as a personal tab in Microsoft products such as in Teams or Outlook Online. Select the SemTalk Online App from the "More Apps" menu of the respective Microsoft application.
+Users can set up the SemTalk Online as a personal tab in Microsoft products such as in Teams or Outlook Online. Select the SemTalk Online App from the "More Apps" menu of the respective Microsoft application.
 
 This scenario is particularly suitable when individuals are executing modeling projects that do not require them to manage a large number models.
 
