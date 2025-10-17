@@ -6,7 +6,7 @@ It is therefore recommended to become familiar with these first steps in order t
 ## Login / Registration
 This section is only relevant if MongoDB is used. User that use SemTalk Online in Microsoft365 environments will not need to register accounts or use a seperate login.
 
-![Login Screen](./images/loginScreen.PNG)
+![Login Screen](./images/loginScreen.png)
 
 If a user account already exists, you can proceed directly to the login process. The selected role must be assigned to the user.
 A user with basic modeling tasks should have the Editor role and select it during login.
@@ -18,7 +18,7 @@ A more detailed explanation of the login screen can be found here:
 
 ## Registration
 
-![Registration screen](./images/signupScreen.PNG)
+![Registration screen](./images/signupScreen.png)
 
 If no user account exists, registration can be performed—provided this function is enabled in the application.
 In the demo application, users can freely register for testing purposes and will automatically be assigned the Editor role.
