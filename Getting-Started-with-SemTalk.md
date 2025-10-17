@@ -26,8 +26,6 @@ In the demo application, users can freely register for testing purposes and will
 A more detailed explanation of the registration screen can be found here:
 [Wiki Page: SemTalk-Registration](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Registration) 
 
-<hr>
-
 # Configuring the SemTalk Online Interface (Editor View)
 
 ![SemTalk Online Overview start screen](./images/SemTalkBPMNStart.PNG)
