@@ -54,7 +54,7 @@ In the mode without a fixed library, these fields are hidden.
 
 # File Storage Options in the Microsoft Environment
 
-More detailed information about SemTalk Online App’s file storage concept can be found on the page [File storage options](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Online-Options-for-file-storage).
+More detailed information about SemTalk Online’s file storage concept can be found on the page [File storage options](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Online-Options-for-file-storage).
 There you can also find information about the available options in the Microsoft 365 environment.
 
 
