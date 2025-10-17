@@ -11,7 +11,7 @@ More details can be found under [File storage options](https://github.com/SemTal
 
 # SemTalk Online as a Microsoft Teams Channel Tab
 
-This option provides an optimal way for modeling groups to work together when executing SemTalk Online App projects. All authorized Team members have access to the same app, with the same settings and configurations.
+This option provides an optimal way for modeling groups to work together when executing SemTalk Online projects. All authorized Team members have access to the same app, with the same settings and configurations.
 In addition, all of Microsoft Teams' functionalities can be used to make the modeling experience more efficient and collaborative (e.g. chat function, integration of related libraries and other information). SemTalk Online's data storage can also be specifically set to a Library within the respective Team. Other settings can also be predefined by the SemTalk Online App's administrator for all SemTalk Online App users.
 
 This is specifically recommended when executing and managing larger, and more detailed modeling landscapes with multiple modelers over longer time periods.
