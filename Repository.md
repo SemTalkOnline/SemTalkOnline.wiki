@@ -1,15 +1,26 @@
-The Repository is the SemTalk database where Object, Method, State, Human Resource and Attribute names are managed across all model files. 
+**SemTalk Object Repositories**
+
+Repositories are the SemTalk database libraries where the names of Objects, Methods, States, Human Resources and Attributes are managed. 
+
+Repository modeling objects are designed to keep model data consistent because Users insert predefined objects from picklists that they use when modeling. As they add new objects into their models, they can be added to this Repository using the **Tools-Export to Repository** tool. 
+
+
+Repositoiries can be managed within SemTalk or they can be integrated with Microsoft Sharepoint or MongoDB databases. 
+
+Repositories can be chosen when logging into SemTalk or users can select the Repository from the Repository pull-down menu.
 
 When you open the SemTalk Default Repository, SemTalk will open the last used Repository.
 
-Use the View pull-down menu to access and modify your Repository. 
-
-Objects from the repository can be used via the “Select” option in an Object's Name dialog of when naming Tasks and Events or when using the Vocabulary option when naming Tasks and Events. The Vocabulary option will list existing Tasks, Methods or States from the Repository. If Repository Object have been translated, it will show the translation based on the language of the open model. In this way, multilingual models can be created quickly and the work can also be transferred to other model files.
+Use the Home pull-down menu to access and modify your Repository. 
 
 ![alt text](images/Repository.png)
 
-Use the Repository's Export Excel command to view the entire Repository content. Then open the exported Excel file to view Object types and their associated individual entries. You can make changes in this Excel file and use Import Excel command to propagate the changes back into your Repository.
+Use the Repository Export Excel command to view the entire Repository content. Open the exported Excel file to view the Object names and their associated individual entries. Users can add and edit Object data in this Excel file and then use Import Excel command to propogate the changes back into your Repository. 
 
-Users can directly create Object names in the Repository View by clicking on an blank space and choosing from the existing Objects or Methods or creating their own terms.
+New objects can be imported into the Repository using the **Tools-Export to Repository** pull-down menu command.  
+
+
+
+
 
 

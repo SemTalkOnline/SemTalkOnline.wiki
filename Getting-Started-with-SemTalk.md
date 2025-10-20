@@ -6,7 +6,7 @@ It is therefore recommended to become familiar with these first steps in order t
 ## Login / Registration
 This section is only relevant if MongoDB is used. User that use SemTalk Online in Microsoft365 environments will not need to register accounts or use a seperate login.
 
-![Login Screen](./images/loginScreen.png)
+![Login Screen](./images/loginScreen.PNG)
 
 If a user account already exists, you can proceed directly to the login process. The selected role must be assigned to the user.
 A user with basic modeling tasks should have the Editor role and select it during login.
@@ -18,7 +18,7 @@ A more detailed explanation of the login screen can be found here:
 
 ## Registration
 
-![Registration screen](./images/registrationScreen.png)
+![Registration screen](./images/registrationScreen.PNG)
 
 If no user account exists, registration can be performed—provided this function is enabled in the application.
 In the demo application, users can freely register for testing purposes and will automatically be assigned the Editor role.
@@ -26,9 +26,11 @@ In the demo application, users can freely register for testing purposes and will
 A more detailed explanation of the registration screen can be found here:
 [Wiki Page: SemTalk-Registration](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Registration) 
 
+<hr>
+
 # Configuring the SemTalk Online Interface (Editor View)
 
-![SemTalk Online Overview start screen](./images/SemTalkBPMNStart.PNG)
+![SemTalk Online Overview start screen](./images/Semtalk-Overview1.PNG)
 
 ## Template, Pan & Zoom Window, and More
 
@@ -103,8 +105,25 @@ When working with pools and swimlanes, it is recommended to first create and pos
 - Name, comments, hyperlinks, and attributes can be entered.
 - Depending on the element type, refinements, assignees, or other notation-specific settings may also be available.
 
+Users **Add Objects** to the Diagram by dragging and dropping them from the Stencil onto the Diagram. 
 
+**Name Objects** by double clicking on the Object, by opening the object's right-mouse click menu or by using the Vocabulary naming option discussed below. 
 
+**Connect Objects** by hovering your cursor over the center of an Object until the hand icon appears. Hold down your cursor and draw the connection to the next object. 
+
+Connection types are also related to the Diagram type. Users are able to create user-defined connectors but it is generally not recommended because user-defined connectors are not considered when running process flow consistency checks. 
+
+Process objects have a auto-draw connector feature. This allows users to automatically create connectors when they choose the object's target object.
+
+**Structured Object Naming via Vocabulary**
+
+In addition to naming objects via double-click and right mouse click, SemTalk also includes a structured naming option. Most process work-steps have names that consist of a verb and a noun. For example, the process step 'Send Invoice' is the verb 'Send' and the noun 'Invoice'. 
+
+When adding new Object names to process flow objects, instead of simply adding a name, modelers using the Vocabulary option select the Object (noun) and Method (verb) from picklists. If the Object and Method are not in the picklist, they can add them to the local Repository. Keeping modeling information consistent is especially important when there are multiple modeling projects and/ or multiple people modeling or when the models are being used to support training. 
+
+Repositories can be local on only be related the the active model or they can be centralized so that everyone in the organization uses the same terminology. 
+
+![alt text](images/Vocabulary.png)
 
 
 
