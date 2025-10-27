@@ -16,7 +16,7 @@ The following is a brief description of the “core elements” used in a Busine
 
 The following is an example of a BPMN Business Process Diagram:
 
-![alt](url)//BPMN-Overview.png
+![alt](url)-BPMN-Overview.png
 
 Business Processes are generally read from left to right. 
 A process begins with initial input Events and ends with pre-defined output Events. Between the two are a defined process sequence of Tasks (process steps) with directional arrows showing the process Flow. Tasks can be followed by Gateways that show branches that occur in the process flow based on incoming conditions. The example Gateways show above relate to the completion of testing results.  “Is the complete?”. If ‘Yes’ go to the end Event “All Tests Complete”, if ‘No’ go to “Perform Test’.”
