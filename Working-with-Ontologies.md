@@ -1,13 +1,15 @@
 
 ## Introduction
 
-SemTalkOnline allows users to create knowledge models in the form of **Ontologies**. Ontological **Classes**, or concepts, are groupings of things with common properties that describe the **Objects** that exist within a specific domain. Users select the **Ontology Modeling Template** when creating a new model. Ontologies can be modeled independently in an **Ontology Model** or linked to existing **Business Process Models** where ontologies are modeled within the **BPMN or EPC Models**.
+SemTalkOnline allows users to create knowledge models in the form of **Ontologies**. Ontological **Classes**, or concepts, are groupings of things with common properties that describe the **Objects** that exist within a specific **Domain**. Users select the **Ontology Modeling Template** when creating a new model. Ontologies are modeled independently in an **Ontology Model** or they are created within  **Business Process** and **EPC Models**. If an **Ontology Model** exists, it can be integrated into the shared Meta Model that is used to share process model data in all modeling activities within an organization.
 
 **Class Representation**
 
-SemTalkOnline distinguishes between two types of representation for ontological classes - one for classes and one for instances of classes.
+SemTalkOnline distinguishes between two types of representations: Ontological **Classes** and **Instances of Classes**.
 
-In the above example, classes are represented as white ellipses, while instances are represented by gray ellipses.
+![alt](C:\Wikis\ENGWork\SemTalkOnline\images\Ontology1.PNG)
+
+In the above example, Classes are represented as white ellipses, while instances are represented by gray ellipses.
 However, classes in ontologies can also be represented as rectangles in accordance with the UML standard, which also allows you to see the associated method names in addition to the class names.
 To obtain this representation (UML notation), the checkbox “UML Class Shape in Ontologies” must be selected in the general options.
 Note: The default color scheme can be changed by the user at any time.
