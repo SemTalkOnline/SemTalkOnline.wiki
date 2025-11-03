@@ -31,6 +31,7 @@ NOTE: When inserting embedded images, a model's file size can quickly become lar
 This option inserts a Hyperlink Symbol onto a Diagram where relevant Hyperlinks can be added.
 Hyperlink Image icons are placed on the drawing sheet. After the Hyperlink has been added to the image, users right click on the Hyperlink object to open available Hyperlinks. 
 Insert Hyperlinks Objects by dragging  and dropping the Hyperlink object from the Stencil onto the Diagram. 
+
 ![Image as Hyperlink as Symbol](./images/HyperlinkObject1b.png)
 
 Then right click on the newly created Hyperlink object and select Properties to add a Name to the Hyperlink object and to add the Hyperlinks associated with the Hyperlink object. Add each Hyperlink by selecting **+ New** and then select **Save** to add the Hyperlink information to the object. 
