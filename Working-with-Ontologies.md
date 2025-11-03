@@ -1,5 +1,5 @@
 
-# Introduction
+## Introduction
 
 SemTalkOnline allows users to create knowledge models in the form of ontologies. Ontological classes, or concepts, are groupings of things with common properties that describe the entities within a specific domain. Users select the Ontology Template when creating a new model. Ontologies can be modeled independently in an Ontology Model or linked to existing Business Process Models where ontologies are modeled within the BPMN or EPC Models. These options are discussed in more detail below.
 Class Representation
