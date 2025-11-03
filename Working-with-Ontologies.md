@@ -1,7 +1,9 @@
 
 ## Introduction
 
-SemTalkOnline allows users to create knowledge models in the form of **Ontologies**. Ontological **Classes**, or concepts, are groupings of things with common **Properties** that describe the **Objects** that exist within a specific **Domain**. Users select the **Ontology Modeling Template** when creating a new model. Ontologies are modeled independently in an **Ontology Model** or they are created within  **Business Process** and **EPC Models**. 
+SemTalkOnline allows users to create knowledge models in the form of **Ontologies**. Ontological **Classes**, or concepts, are groupings of things with common **Properties** that describe the **Objects** that exist within a specific **Domain**. 
+
+Users select the **Ontology Modeling Template** when creating a new model. Ontologies are modeled independently in an **Ontology Model** or they are created within  **Business Process** and **EPC Models**. 
 NOTE: If an **Ontology Model** exists, it can be integrated into the shared Meta Model that is used to share process model data in all modeling activities within an organization.
 
 **Class Representation**
