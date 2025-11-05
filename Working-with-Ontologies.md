@@ -1,34 +1,58 @@
 
-# Working with Ontologies
-Introduction
-SemTalkOnline allows users to create knowledge models in the form of ontologies. Ontological classes, or concepts, are groupings of things with common properties that describe the entities within a specific domain. Users select the Ontology Template when creating a new model. Ontologies can be modeled independently in an Ontology Model or linked to existing Business Process Models where ontologies are modeled within the BPMN or EPC Models. These options are discussed in more detail below.
-Class Representation
-SemTalkOnline distinguishes between two types of representation for ontological classes - one for classes and one for instances of classes.
+## Introduction
 
-In the above example, classes are represented as white ellipses, while instances are represented by gray ellipses.
+SemTalkOnline integrates a shared knowledge platform using **Ontologies**. Ontological **Classes**, or concepts, are groupings of things with common **Properties** that describe the **Objects** that exist within a specific **Domain**. Objects that have been modeled in an Ontology are shown in picklists that are shown when modeling. When modelers choose an Object from a picklist it automatically shows the Object's **Properties** that were defined when creating the Ontology.
+
+Ontologies can be modeled independently in an **Ontology Model** or they are created within  **Business Process** and **EPC Models** when using the **Vocabulary** function when naming process flow Objects. 
+NOTE: If an **Ontology Model** exists, the Objects in the Ontology Model can be integrated into **Business Process** and **EPC Models** using the Meta Model that is used to share process model data in all modeling activities within an organization.
+
+Select the **Ontology Modeling Template** when creating a new Ontology model. 
+
+**Class Representation**
+
+SemTalkOnline distinguishes between two types of representations: Ontological **Classes** and **Instances of Classes**.
+
+![alt](Wikis\images\Ontology1.PNG)
+
+In the above example, Classes are represented as white ellipses, while instances are represented by gray ellipses.
 However, classes in ontologies can also be represented as rectangles in accordance with the UML standard, which also allows you to see the associated method names in addition to the class names.
 To obtain this representation (UML notation), the checkbox “UML Class Shape in Ontologies” must be selected in the general options.
 Note: The default color scheme can be changed by the user at any time.
-Creating new ontologies
-Creating a new ontology model
-To create a new ontology model, first select the “File -> New” function from the main menu.
-In the dialog box that appears, select the ‘Ontology’ template and confirm with “OK.”
-SemTalkOnline then provides the user with the appropriate template with shapes for modeling ontologies (see Working with Ontologies). It should be noted that only ontologies can be created as additional diagrams/drawing sheets in an ontology model. This is different for business process models. In these, ontologies can also be included as additional diagrams alongside business processes.
-Recreating ontology models in connection with business process models
-In order to provide additional knowledge about a business process in an integrated manner, SemTalkOnline offers users the option of creating an ontology for an existing business process model in an additional diagram or on a new drawing sheet. To do this, select the “Diagram -> New” function in the main menu.
-In the subsequent dialog box, first select the “Ontology” template. SemTalkOnline responds immediately and suggests the name “Ontology-1” in the top input field “Name.” The user can then give the ontology diagram a new name before closing the dialog box with “OK.”
-Working with ontologies
-Template
-Selecting an ontology as a model template also determines the type of template that SemTalkOnline uses to provide the user with shapes for modeling.
-The shapes can now be dragged and dropped onto the drawing area or into the diagram.
-As an editor, the user sees the following shapes
+
+##Creating New Ontologies
+
+**Create a New Ontology Model**
+
+* Select **File -> New** from the main menu.
+
+Select the ‘Ontology’ option and confirm with “OK.”
+
+SemTalk Online will open the appropriate Diagram with the corresponding Ontology Objects. NOTE: only ontologies can be created as additional diagrams/drawing sheets in an ontology model. This is different for business process models. In these, ontologies can also be included as additional diagrams alongside business processes.
+
+#Creating Ontology Models for Business Process Models
+
+SemTalkOnline offers users the option of creating an Ontology for existing Business Process Models so that modelers can integrate existing knowledge in a structured, integrated manner. 
+
+* Select the **Diagram - New** in the main pull-down menu.
+* Then select the “Ontology” template. SemTalkOnline responds immediately and suggests the name “Ontology-1” in the **Name** field. Users should edit this name to the name of their choice and then select **OK**.
+
+**Working with Ontology Diagrams**
+
+* When selecting an Ontology as a model template this option also determines the type of Diagram that SemTalkOnline uses to provide the user with the Object shapes used for modeling.
+
+Simply drag and drop these Object shapes onto your **Diagram**.
+
+Editor level Modelers will see the following Object shapes:
 •	Class
 •	Instance
 •	Comment
 •	Text
 •	Image
-QuickShapes
-SemTalkOnline also offers the user the option of performing further modeling directly on existing shapes. To do this, the user can call up the so-called “QuickShape” by hovering the mouse over an existing shape.
+
+**QuickShapes**
+
+QuickShapes allow modelers to quickly create linked Objects by hovering the mouse over an existing shape and then choosing the desired Object that should be connected to the selected Object.
+
 These modeling elements can be selected from the QuickShapes
 •	Instance (gray box)
 •	This creates an instance of the relevant class.
