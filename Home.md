@@ -1,20 +1,18 @@
-SemTalk® Online is a tool for business process modeling and ontology editing. SemTalk is designed to manage process knowledge, both in terms of workflows and in terms of identifying and providing metadata for documents and other content-related needs such as portals and smart forms.
+**SemTalk® Online** is a tool for **Business Process Modeling** and **Ontology Editing**. SemTalk is designed to manage process knowledge, both in terms of workflows and in terms of identifying and providing metadata for documents and other content-related needs such as portals and smart forms.
 
-Document business processes in your: 
-
+### Document business processes in your: 
 - Browser 
 - Microsoft Teams 
 - Microsoft SharePoint 
 - Or on your PC  
 
-Rapidly create high quality models using: 
-
+### Rapidly create high quality models using: 
 - Pre-defined Quick Shapes 
 - Quick formatting options 
-- Vocabulary-based modelling 
-- Embedded modelling rules 
-- Create corporate-wide value by: 
+- Vocabulary-based modeling 
+- Embedded modeling rules 
 
+### Create corporate-wide value by: 
 - Linking relevant documents to process elements 
 - Merging diagrams and models into an interconnected model landscape 
 - Publishing processes and associated information into a centralized portal application 
@@ -24,10 +22,9 @@ Rapidly create high quality models using:
 - Integrating processes into Workflow-Systems 
 - Defining SharePoint and Term Store Meta Data 
 - Classifying document types 
-- Generating task lists in Microsoft ToDo (aka Planner) 
+- Generating task lists in Microsoft To Do (aka Planner) 
 
-Explore the many additional SemTalk Online functionalities designed to enrich and optimally take advantage of your process data: 
-
+Explore SemTalk Online's extensive functionalities designed to add maximal value to your process data: 
 - Get inspired by using integrated ChatGPT  
 - Customize header and footer information to best suit your needs 
 - Mange your vocabulary in a centralized repository 
@@ -36,9 +33,6 @@ Explore the many additional SemTalk Online functionalities designed to enric
 - Create ontological und vocabulary models specific to your organization 
 - Export your process data using one of the many export options 
 
+SemTalk Online can be used in Semtation GmbH’s hosted infrastructure (Microsoft Azure) or it can be installed directly in your company’s  Cloud or server infrastructure. Contact us and we will gladly help you to find the most appropriate solution to meet your needs. 
 
-
-
-SemTalk Online can be used in Semtation GmbH’s hosted infrastructure (Microsoft Azure) or it can be installed in your company’s infrastructre (your institution’s Cloud or server landscape). Contact us and we will gladly help you to find the most appropriate solution to meet your needs. 
-
-If you have any questions or would like to make any suggestions, please use [SemTalkOnline/SemTalkOnline · Discussions · GitHub,](https://github.com/SemTalkOnline/SemTalkOnline/discussions) or contact at support@semtalk.com or +49 (0)331 581 39 36.
+If you have any questions, or would like to make any suggestions, please use [SemTalkOnline/SemTalkOnline · Discussions · GitHub,](https://github.com/SemTalkOnline/SemTalkOnline/discussions) or contact at support@semtalk.com or +49 (0)331 581 39 36.
