@@ -1,18 +1,18 @@
 **SemTalk® Online** is a tool for **Business Process Modeling** and **Ontology Editing**. SemTalk is designed to manage process knowledge, both in terms of workflows and in terms of identifying and providing metadata for documents and other content-related needs such as portals and smart forms.
 
-### Document business processes in your: 
+#### Document business processes in your: 
 - Browser 
 - Microsoft Teams 
 - Microsoft SharePoint 
 - Or on your PC  
 
-### Rapidly create high quality models using: 
+#### Rapidly create high quality models using: 
 - Pre-defined Quick Shapes 
 - Quick formatting options 
 - Vocabulary-based modeling 
 - Embedded modeling rules 
 
-### Create corporate-wide value by: 
+#### Create corporate-wide value by: 
 - Linking relevant documents to process elements 
 - Merging diagrams and models into an interconnected model landscape 
 - Publishing processes and associated information into a centralized portal application 
@@ -24,7 +24,7 @@
 - Classifying document types 
 - Generating task lists in Microsoft To Do (aka Planner) 
 
-Explore SemTalk Online's extensive functionalities designed to add maximal value to your process data: 
+#### Add maximal value to your process data: 
 - Get inspired by using integrated ChatGPT  
 - Customize header and footer information to best suit your needs 
 - Mange your vocabulary in a centralized repository 
