@@ -57,14 +57,14 @@ Additional useful options for beginners:
 
 The main menu contains a variety of functions.
 These are described in detail on other wiki pages. Follow the links below to learn more:
-- [Wiki page: Menu File](https://github.com/SemTalkOnline/SemTalkOnline/wiki/File-Menu)
-- [Wiki page: Menu Home](https://github.com/SemTalkOnline/SemTalkOnline/wiki/Home-Menu)
-- [Wiki page: Menu Shape](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Symbol)
-- [Wiki page: Menu Object](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Objekt)
-- [Wiki page: Menu Process](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Prozess)
-- [Wiki page: Menu Diagram](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Diagramm)
-- [Wiki page: Menu Explorer](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Explorer)
-- [Wiki page: Menu Tools](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Extras)
+- [File](https://github.com/SemTalkOnline/SemTalkOnline/wiki/File-Menu)
+- [Home](https://github.com/SemTalkOnline/SemTalkOnline/wiki/Home-Menu)
+- [Shape](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Symbol)
+- [Object](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Objekt)
+- [Process](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Prozess)
+- [Diagram](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Diagramm)
+- [Explorer](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Explorer)
+- [Tools](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Menüeintrag-Extras)
 
 
 ## Getting Started with Modeling
