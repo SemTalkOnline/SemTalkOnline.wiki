@@ -1,6 +1,6 @@
 # Getting Started with SemTalk
 
-The following is an initial overview of the most important steps for new users when setting up SemTalk Online and to help new users learn about SemTalk Online's basic functions.
+The following is an initial overview to help new users set-up and use SemTalk Online.
 
 ## Login / Registration
 This section is only relevant when MongoDB is used. Microsoft365 users do not need to Register or use a separate login.
