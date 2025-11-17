@@ -9,7 +9,7 @@ This section is only relevant when MongoDB is used. Microsoft365 users do not ne
 
 If a user account already exists, proceed directly to the **Login**. When selecting a **Role**, the user must be assigned the selected **Role**.
 
-A Demo user, or users with basic modeling tasks, should select the **Editor Role**.
+Demo users, or users with basic modeling tasks, should select the **Editor Role**.
 
 A more detailed explanation of the login screen can be found here:
 [SemTalk Login](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Login) 
@@ -20,11 +20,10 @@ A more detailed explanation of the login screen can be found here:
 
 ![Registration screen](./images/registrationScreen.png)
 
-If no user account exists, registration can be performed—provided this function is enabled in the application.
-In the demo application, users can freely register for testing purposes and will automatically be assigned the Editor role.
+If the user is a Demo User, or if an account exists, Registration will proceed.
 
-A more detailed explanation of the registration screen can be found here:
-[Wiki Page: SemTalk-Registration](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Registration) 
+A more detailed explanation of the Registration screen can be found here: 
+[Registration](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Registration) 
 
 <hr>
 
