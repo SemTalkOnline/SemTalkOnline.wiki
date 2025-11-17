@@ -22,16 +22,16 @@ A more detailed explanation of the **Login** can be found here:
 
 If the user is a Demo User, or if an account exists, Registration will proceed.
 
-A more detailed explanation of the Registration screen can be found here: 
+A more detailed explanation of Registration can be found here: 
 [Registration](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Registration) 
 
 <hr>
 
-# Configuring the SemTalk Online Interface (Editor View)
+# Configuring SemTalk Online (Editor View)
 
 ![SemTalk Online Overview start screen](./images/Semtalk-Overview1.PNG)
 
-## Template, Pan & Zoom Window, and More
+## Stencil, Pan & Zoom,
 
 Important tools for successfully creating process models include the template with modeling elements and the pan & zoom window.
 Depending on the basic configuration of the application and user preference, these tools can be customized.
