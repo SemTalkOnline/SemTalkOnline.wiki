@@ -11,7 +11,7 @@ If a user account already exists, proceed directly to the **Login**. When select
 
 Demo users, or users with basic modeling tasks, should select the **Editor Role**.
 
-A more detailed explanation of the login screen can be found here:
+A more detailed explanation of the **Login** can be found here:
 [SemTalk Login](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Login) 
 
 <hr>
