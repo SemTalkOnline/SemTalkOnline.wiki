@@ -1,18 +1,18 @@
 # Getting Started with SemTalk
 
-This wiki page provides an initial overview of the most important steps for setting up the SemTalk Online environment for new users.
-It is therefore recommended to become familiar with these first steps in order to optimally adapt your SemTalk Online environment to your own requirements.
+The following is an initial overview of the most important steps for new users when setting up SemTalk Online and to help new users learn about SemTalk Online's basic functions.
 
 ## Login / Registration
-This section is only relevant if MongoDB is used. User that use SemTalk Online in Microsoft365 environments will not need to register accounts or use a seperate login.
+This section is only relevant when MongoDB is used. Microsoft365 users do not need to Register or use a separate login.
 
 ![Login Screen](./images/loginScreen.png)
 
-If a user account already exists, you can proceed directly to the login process. The selected role must be assigned to the user.
-A user with basic modeling tasks should have the Editor role and select it during login.
+If a user account already exists, proceed directly to the **Login**. When selecting a **Role**, the user must be assigned the selected **Role**.
+
+A Demo user, or users with basic modeling tasks, should select the **Editor Role**.
 
 A more detailed explanation of the login screen can be found here:
-[Wiki Page: SemTalk-Login](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Login) 
+[SemTalk Login](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Login) 
 
 <hr>
 
