@@ -9,8 +9,10 @@ This section is only relevant if MongoDB is used. Users that use SemTalk Online 
 
 If a **User Account** already exists, proceed directly to login and select an **Authorized Role**. Users assigned basic modeling tasks should select the  **Editor Role**.
 
-A more detailed explanation of the login screen can be found here:
-[Wiki Page: SemTalk-Login](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Login) 
+Demo users, or users with basic modeling tasks, should select the **Editor Role**.
+
+A more detailed explanation of the **Login** can be found here:
+[SemTalk Login](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Login) 
 
 <hr>
 
