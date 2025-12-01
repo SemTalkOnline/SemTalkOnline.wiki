@@ -64,7 +64,7 @@ The size of Swimlanes and Swimlane Pools can be adjusted individually.
 Pools and Swimlanes can be edited using the "ResizeContainer" option.
 
 - Left-click on Settings 
- ![Settings Icon](images/SettingsIcon1.PNG)
+ ![Settings Icon](images/settingsicon1.png)
 * Scroll down to the option "ResizeContainer"
 * Click **ResizeContainer** checkbox to activate.
 
