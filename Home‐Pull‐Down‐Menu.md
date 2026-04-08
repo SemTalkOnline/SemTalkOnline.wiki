@@ -1,4 +1,4 @@
-# Home
+# Home Pull-Down Menu
 
 **Home**:  The Home menu allows users to: 
 * Customize their GUI, 
